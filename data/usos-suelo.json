@@ -1,0 +1,462 @@
+{
+ "zona": "Baix Llobregat",
+ "superficie_ha": 48790.3,
+ "resolucion_m": 10,
+ "generado": "2026-12-22",
+ "metodo": "Clasificación en rejilla de 10 m dentro de los 30 términos municipales. Prioridad: edificios emblemáticos > río y agua > zona empresarial > parques > otros usos urbanos > ciudad > agrícola > cobertura por satélite (bosque, cultivos, construido, agua).",
+ "fuentes": [
+  "OpenStreetMap: usos del suelo, edificios y agua (ODbL), extracto 2026-12",
+  "ESA WorldCover 10 m 2021 (CC BY 4.0)",
+  "Edificios emblemáticos del visor (public/data/emblematicos.geojson)"
+ ],
+ "clases": [
+  {
+   "id": "bosque",
+   "nombre": "Bosque y matorral",
+   "color": "#2e7d32",
+   "ha": 28879.8,
+   "pct": 59.19
+  },
+  {
+   "id": "parques",
+   "nombre": "Parques y jardines",
+   "color": "#8bc34a",
+   "ha": 831.9,
+   "pct": 1.7
+  },
+  {
+   "id": "empresas",
+   "nombre": "Zona empresarial",
+   "color": "#7e57c2",
+   "ha": 3248.3,
+   "pct": 6.66
+  },
+  {
+   "id": "ciudad",
+   "nombre": "Ciudad (residencial y equipamientos)",
+   "color": "#ef8a3c",
+   "ha": 9870.7,
+   "pct": 20.23
+  },
+  {
+   "id": "emblematicos",
+   "nombre": "Edificios emblemáticos",
+   "color": "#ffd600",
+   "ha": 24.1,
+   "pct": 0.05
+  },
+  {
+   "id": "agricola",
+   "nombre": "Agrícola",
+   "color": "#d4c35a",
+   "ha": 4198.6,
+   "pct": 8.61
+  },
+  {
+   "id": "agua",
+   "nombre": "Río y zonas húmedas",
+   "color": "#29b6f6",
+   "ha": 594.6,
+   "pct": 1.22
+  },
+  {
+   "id": "otros",
+   "nombre": "Infraestructuras, obras y suelo desnudo",
+   "color": "#9e9e9e",
+   "ha": 1142.2,
+   "pct": 2.34
+  }
+ ],
+ "municipios": {
+  "Abrera": {
+   "superficie_ha": 1996.3,
+   "pct": {
+    "bosque": 57.79,
+    "parques": 0.42,
+    "empresas": 10.06,
+    "ciudad": 16.08,
+    "emblematicos": 0.01,
+    "agricola": 13.22,
+    "agua": 1.38,
+    "otros": 1.04
+   }
+  },
+  "Begues": {
+   "superficie_ha": 5035.2,
+   "pct": {
+    "bosque": 88.63,
+    "parques": 0.19,
+    "empresas": 0.06,
+    "ciudad": 6.28,
+    "emblematicos": 0.0,
+    "agricola": 2.67,
+    "agua": 0.01,
+    "otros": 2.15
+   }
+  },
+  "Castelldefels": {
+   "superficie_ha": 1296.2,
+   "pct": {
+    "bosque": 30.13,
+    "parques": 3.89,
+    "empresas": 2.42,
+    "ciudad": 56.82,
+    "emblematicos": 0.03,
+    "agricola": 1.45,
+    "agua": 2.06,
+    "otros": 3.2
+   }
+  },
+  "Castellví de Rosanes": {
+   "superficie_ha": 1636.5,
+   "pct": {
+    "bosque": 88.23,
+    "parques": 0.0,
+    "empresas": 1.37,
+    "ciudad": 7.22,
+    "emblematicos": 0.01,
+    "agricola": 3.13,
+    "agua": 0.04,
+    "otros": 0.01
+   }
+  },
+  "Cervelló": {
+   "superficie_ha": 2418.4,
+   "pct": {
+    "bosque": 77.47,
+    "parques": 0.28,
+    "empresas": 1.75,
+    "ciudad": 16.71,
+    "emblematicos": 0.0,
+    "agricola": 1.74,
+    "agua": 0.02,
+    "otros": 2.03
+   }
+  },
+  "Collbató": {
+   "superficie_ha": 1808.6,
+   "pct": {
+    "bosque": 80.82,
+    "parques": 0.32,
+    "empresas": 0.47,
+    "ciudad": 12.91,
+    "emblematicos": 0.0,
+    "agricola": 5.02,
+    "agua": 0.32,
+    "otros": 0.14
+   }
+  },
+  "Corbera de Llobregat": {
+   "superficie_ha": 1830.5,
+   "pct": {
+    "bosque": 61.08,
+    "parques": 0.27,
+    "empresas": 0.34,
+    "ciudad": 35.93,
+    "emblematicos": 0.0,
+    "agricola": 2.13,
+    "agua": 0.13,
+    "otros": 0.13
+   }
+  },
+  "Cornellà de Llobregat": {
+   "superficie_ha": 688.0,
+   "pct": {
+    "bosque": 11.38,
+    "parques": 8.65,
+    "empresas": 21.0,
+    "ciudad": 50.37,
+    "emblematicos": 0.1,
+    "agricola": 6.66,
+    "agua": 0.4,
+    "otros": 1.45
+   }
+  },
+  "Esparreguera": {
+   "superficie_ha": 2723.4,
+   "pct": {
+    "bosque": 71.6,
+    "parques": 0.41,
+    "empresas": 4.37,
+    "ciudad": 12.77,
+    "emblematicos": 0.02,
+    "agricola": 7.87,
+    "agua": 1.22,
+    "otros": 1.76
+   }
+  },
+  "Esplugues de Llobregat": {
+   "superficie_ha": 453.3,
+   "pct": {
+    "bosque": 25.9,
+    "parques": 11.69,
+    "empresas": 5.79,
+    "ciudad": 49.9,
+    "emblematicos": 0.02,
+    "agricola": 4.47,
+    "agua": 0.04,
+    "otros": 2.18
+   }
+  },
+  "Gavà": {
+   "superficie_ha": 3093.7,
+   "pct": {
+    "bosque": 60.64,
+    "parques": 1.38,
+    "empresas": 5.3,
+    "ciudad": 14.37,
+    "emblematicos": 0.03,
+    "agricola": 15.64,
+    "agua": 0.44,
+    "otros": 2.2
+   }
+  },
+  "Martorell": {
+   "superficie_ha": 1281.0,
+   "pct": {
+    "bosque": 40.03,
+    "parques": 1.69,
+    "empresas": 26.59,
+    "ciudad": 21.52,
+    "emblematicos": 0.01,
+    "agricola": 5.18,
+    "agua": 1.22,
+    "otros": 3.76
+   }
+  },
+  "Molins de Rei": {
+   "superficie_ha": 1580.8,
+   "pct": {
+    "bosque": 71.08,
+    "parques": 0.86,
+    "empresas": 5.38,
+    "ciudad": 15.51,
+    "emblematicos": 0.02,
+    "agricola": 4.6,
+    "agua": 1.31,
+    "otros": 1.25
+   }
+  },
+  "Olesa de Montserrat": {
+   "superficie_ha": 1664.5,
+   "pct": {
+    "bosque": 66.6,
+    "parques": 0.62,
+    "empresas": 5.51,
+    "ciudad": 15.04,
+    "emblematicos": 0.03,
+    "agricola": 10.15,
+    "agua": 1.09,
+    "otros": 0.96
+   }
+  },
+  "Pallejà": {
+   "superficie_ha": 848.0,
+   "pct": {
+    "bosque": 59.93,
+    "parques": 0.88,
+    "empresas": 7.54,
+    "ciudad": 27.12,
+    "emblematicos": 0.01,
+    "agricola": 1.24,
+    "agua": 1.56,
+    "otros": 1.73
+   }
+  },
+  "la Palma de Cervelló": {
+   "superficie_ha": 535.9,
+   "pct": {
+    "bosque": 79.01,
+    "parques": 3.62,
+    "empresas": 1.05,
+    "ciudad": 8.81,
+    "emblematicos": 0.0,
+    "agricola": 3.22,
+    "agua": 0.02,
+    "otros": 4.26
+   }
+  },
+  "el Papiol": {
+   "superficie_ha": 875.2,
+   "pct": {
+    "bosque": 67.7,
+    "parques": 0.3,
+    "empresas": 5.13,
+    "ciudad": 14.93,
+    "emblematicos": 0.03,
+    "agricola": 4.29,
+    "agua": 1.25,
+    "otros": 6.37
+   }
+  },
+  "el Prat de Llobregat": {
+   "superficie_ha": 3370.9,
+   "pct": {
+    "bosque": 26.25,
+    "parques": 2.41,
+    "empresas": 18.81,
+    "ciudad": 26.8,
+    "emblematicos": 0.5,
+    "agricola": 9.76,
+    "agua": 7.35,
+    "otros": 8.13
+   }
+  },
+  "Sant Andreu de la Barca": {
+   "superficie_ha": 565.4,
+   "pct": {
+    "bosque": 30.57,
+    "parques": 3.28,
+    "empresas": 29.0,
+    "ciudad": 34.46,
+    "emblematicos": 0.02,
+    "agricola": 0.53,
+    "agua": 1.22,
+    "otros": 0.93
+   }
+  },
+  "Sant Boi de Llobregat": {
+   "superficie_ha": 2151.5,
+   "pct": {
+    "bosque": 25.36,
+    "parques": 3.5,
+    "empresas": 9.01,
+    "ciudad": 27.72,
+    "emblematicos": 0.07,
+    "agricola": 31.59,
+    "agua": 0.81,
+    "otros": 1.95
+   }
+  },
+  "Sant Climent de Llobregat": {
+   "superficie_ha": 1077.1,
+   "pct": {
+    "bosque": 94.48,
+    "parques": 0.06,
+    "empresas": 0.55,
+    "ciudad": 4.04,
+    "emblematicos": 0.02,
+    "agricola": 0.72,
+    "agua": 0.03,
+    "otros": 0.1
+   }
+  },
+  "Sant Esteve Sesrovires": {
+   "superficie_ha": 1845.4,
+   "pct": {
+    "bosque": 52.95,
+    "parques": 4.25,
+    "empresas": 12.44,
+    "ciudad": 16.6,
+    "emblematicos": 0.01,
+    "agricola": 12.22,
+    "agua": 0.22,
+    "otros": 1.31
+   }
+  },
+  "Sant Feliu de Llobregat": {
+   "superficie_ha": 1194.8,
+   "pct": {
+    "bosque": 52.41,
+    "parques": 3.8,
+    "empresas": 10.9,
+    "ciudad": 17.62,
+    "emblematicos": 0.03,
+    "agricola": 13.11,
+    "agua": 0.61,
+    "otros": 1.52
+   }
+  },
+  "Sant Joan Despí": {
+   "superficie_ha": 621.0,
+   "pct": {
+    "bosque": 12.98,
+    "parques": 7.61,
+    "empresas": 13.6,
+    "ciudad": 36.56,
+    "emblematicos": 0.03,
+    "agricola": 26.35,
+    "agua": 1.14,
+    "otros": 1.71
+   }
+  },
+  "Sant Just Desvern": {
+   "superficie_ha": 778.2,
+   "pct": {
+    "bosque": 62.6,
+    "parques": 3.9,
+    "empresas": 7.05,
+    "ciudad": 22.6,
+    "emblematicos": 0.02,
+    "agricola": 3.53,
+    "agua": 0.03,
+    "otros": 0.27
+   }
+  },
+  "Sant Vicenç dels Horts": {
+   "superficie_ha": 914.3,
+   "pct": {
+    "bosque": 31.4,
+    "parques": 3.61,
+    "empresas": 11.29,
+    "ciudad": 37.94,
+    "emblematicos": 0.01,
+    "agricola": 13.05,
+    "agua": 1.08,
+    "otros": 1.62
+   }
+  },
+  "Santa Coloma de Cervelló": {
+   "superficie_ha": 742.5,
+   "pct": {
+    "bosque": 44.64,
+    "parques": 3.46,
+    "empresas": 2.38,
+    "ciudad": 19.22,
+    "emblematicos": 0.03,
+    "agricola": 26.89,
+    "agua": 1.52,
+    "otros": 1.86
+   }
+  },
+  "Torrelles de Llobregat": {
+   "superficie_ha": 1367.7,
+   "pct": {
+    "bosque": 76.65,
+    "parques": 0.62,
+    "empresas": 0.27,
+    "ciudad": 18.63,
+    "emblematicos": 0.01,
+    "agricola": 3.09,
+    "agua": 0.14,
+    "otros": 0.6
+   }
+  },
+  "Vallirana": {
+   "superficie_ha": 2371.4,
+   "pct": {
+    "bosque": 63.36,
+    "parques": 0.13,
+    "empresas": 1.87,
+    "ciudad": 27.43,
+    "emblematicos": 0.0,
+    "agricola": 0.35,
+    "agua": 0.01,
+    "otros": 6.85
+   }
+  },
+  "Viladecans": {
+   "superficie_ha": 2024.4,
+   "pct": {
+    "bosque": 35.75,
+    "parques": 2.83,
+    "empresas": 9.0,
+    "ciudad": 24.05,
+    "emblematicos": 0.0,
+    "agricola": 22.68,
+    "agua": 4.32,
+    "otros": 1.37
+   }
+  }
+ }
+}
